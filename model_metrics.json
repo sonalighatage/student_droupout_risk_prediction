@@ -1,0 +1,15 @@
+{
+  "MAE": 0.2825083333333333,
+  "RMSE": 0.38327090071297265,
+  "R2": 0.16414334317246937,
+  "features": [
+    "GPA",
+    "Semester_GPA",
+    "CGPA",
+    "Stress_Index",
+    "Attendance_Rate",
+    "Assignment_Delay_Days"
+  ],
+  "target_min": 0.0,
+  "target_max": 1.0
+}
